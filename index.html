@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clon ESPN Tenis</title>
+    <link rel="icon" type="image/svg+xml" href="https://upload.wikimedia.org/wikipedia/commons/2/2f/ESPN_wordmark.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="scores-bar">
+        <div class="scores-dropdowns">
+            <div class="dropdown">Tenis (H) <i class="fa-solid fa-chevron-down"></i></div>
+            <div class="dropdown">5 May <i class="fa-solid fa-chevron-down"></i></div>
+        </div>
+        
+        <div class="matches-carousel">
+            <div class="match-card">
+                <div class="match-item">🇺🇸 J. Brooksby <span>3 6<sup>8</sup></span></div>
+                <div class="match-item winner">🇦🇷 S. Baez <span>6 7<sup>10</sup></span></div>
+            </div>
+            <div class="match-card">
+                <div class="match-item">🇦🇷 C. Ugo Carabelli <span>3 6 6<sup>5</sup></span></div>
+                <div class="match-item winner">🇰🇿 A. Shevchenko <span>6 4 7<sup>7</sup></span></div>
+            </div>
+            <div class="match-card">
+                <div class="match-item winner">🇩🇪 J. Struff <span>6 6</span></div>
+                <div class="match-item">🇦🇷 F. Comesana <span>2 4</span></div>
+            </div>
+        </div>
+        <a href="#" class="results-link">Resultados »</a>
+    </div>
+
+    <header class="main-header">
+        <div class="header-left">
+            <a href="#" class="logo-container">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/ESPN_wordmark.svg" alt="ESPN" class="logo-espn-img">
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Fútbol</a></li>
+                    <li><a href="#">Rugby</a></li>
+                    <li class="active"><a href="#">Tenis</a></li>
+                    <li><a href="#">F1</a></li>
+                    <li><a href="#">Más Deportes</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="header-right">
+            <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_logo.svg" alt="Disney+" class="disney-icon"></a>
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="#"><i class="fa-solid fa-user-circle"></i></a>
+        </div>
+    </header>
+
+    <nav class="sub-nav">
+        <a href="#" class="tenis-title">
+            <i class="fa-solid fa-baseball"></i> TENIS
+        </a>
+        <a href="#" class="active-tab">Portada</a>
+        <a href="#">Resultados</a>
+        <a href="#">Calendario</a>
+        <a href="#">Rankings</a>
+        <a href="#">Jugadores</a>
+        <a href="#">Grand Slam</a>
+    </nav>
+
+    <main class="main-content">
+        
+        <div class="columna-izquierda">
+            <article class="noticia">
+                <a href="#">
+                    <div class="imagen-contenedor">
+                        <img src="img/vilas.jpg" alt="Vilas y Tiriac">
+                    </div>
+                </a>
+                <div class="texto-noticia">
+                    <h2><a href="#">Del "no tenía talento" al "es el mejor de todos": la sorpresiva declaración del histórico entrenador de Vilas</a></h2>
+                    <p>El rumano Ion Tiriac ponderó el sacrificio sobre las condiciones innatas del argentino para marcar una época.</p>
+                    <span class="tiempo">6h</span>
+                </div>
+            </article>
+
+            <article class="noticia noticia-secundaria">
+                <a href="#" class="imagen-chica">
+                    <img src="img/sinner.jpg" alt="Sinner vs Zverev">
+                </a>
+                <div class="texto-noticia">
+                    <h3><a href="#">"Tiene pesadillas solo de pensar en Sinner": una leyenda del tenis criticó a Zverev</a></h3>
+                    <p>La efímera final entre el italiano y el alemán en el Madrid Open aún continúa generando repercusiones.</p>
+                    <span class="tiempo">3h</span>
+                </div>
+            </article>
+
+            <article class="noticia noticia-secundaria">
+                <a href="#" class="imagen-chica">
+                    <img src="img/fonseca.jpg" alt="Joao Fonseca">
+                </a>
+                <div class="texto-noticia">
+                    <h3><a href="#">"Pensaban que iba a ser el próximo Federer": Fonseca habló de las comparaciones</a></h3>
+                    <p>El juvenil brasileño dio detalles acerca de las vicisitudes que atravesó durante su irrupción.</p>
+                    <span class="tiempo">2h</span>
+                </div>
+            </article>
+        </div>
+
+        <div class="columna-derecha">
+            <aside class="titulares">
+                <h3>TITULARES</h3>
+                <ul>
+                    <li><a href="#">La llamativa maldición de un ex Top 20 en polvo</a></li>
+                    <li><a href="#">El inédito dato de una joven promesa en Roma</a></li>
+                    <li><a href="#">Sterra y su victoria más contundente del año</a></li>
+                    <li><a href="#">Báez tuvo un gran debut en el Roma Open</a></li>
+                </ul>
+            </aside>
+
+            <div class="card-derecha">
+                <a href="#">
+                    <span class="categoria">ATP</span>
+                    <img src="img/atp.jpg" alt="ATP">
+                    <div class="card-texto">
+                        <h4>Calendario y campeones del circuito ATP 2026</h4>
+                        <p>Todos los torneos, con los campeones correspondientes.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>
